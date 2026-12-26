@@ -1,7 +1,7 @@
 {
   "welcomePopup": {
     "enabled": true,
-    "showMode": "once",
+    "showMode": "every_launch",
     "popupId": 1,
     "badge": "OFFICIAL",
     "logoUrl": "https://raw.githubusercontent.com/nitin-kg/my-app-panel/refs/heads/main/IMG_20260727_133317(1).png",
