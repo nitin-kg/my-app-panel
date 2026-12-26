@@ -1,0 +1,21 @@
+{
+  "welcomePopup": {
+    "enabled": true,
+    "logoUrl": "https://raw.githubusercontent.com/nitin-kg/my-app-panel/refs/heads/main/IMG_20260727_133317(1).png",
+    "title": "AlTricksYT",
+    "message": "Humare channel se judne ke liye niche click karein.",
+    "buttonText": "Join Now",
+    "socialLink": "https://t.me/altricksytofficial",
+    "cancelable": true
+  },
+  "updatePopup": {
+    "enabled": false,
+    "latestVersionCode": 1,
+    "logoUrl": "https://raw.githubusercontent.com/nitin-kg/my-app-panel/refs/heads/main/IMG_20260727_133317(1).png",
+    "title": "New Update Available!",
+    "message": "Naya version aa gaya hai. App chalane ke liye update karein.",
+    "buttonText": "Update Now",
+    "updateLink": "https://t.me/altricksytofficial",
+    "cancelable": false
+  }
+}
