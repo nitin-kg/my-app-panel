@@ -1,16 +1,45 @@
 {
   "welcomePopup": {
     "enabled": true,
+    "showMode": "once",
+    "popupId": 1,
+    "badge": "OFFICIAL",
     "logoUrl": "https://raw.githubusercontent.com/nitin-kg/my-app-panel/refs/heads/main/IMG_20260727_133317(1).png",
     "title": "AlTricksYT",
     "message": "Humare channel se judne ke liye niche click karein.",
-    "buttonText": "Join Now",
-    "socialLink": "https://t.me/altricksytofficial",
-    "cancelable": true
+    "cancelable": true,
+    "socialsTitle": "CONNECT WITH US",
+    "links": [
+      {
+        "name": "Telegram Channel",
+        "url": "https://t.me/altricksytofficial",
+        "iconUrl": "https://img.icons8.com/color/96/telegram-app.png",
+        "color": "#0088CC"
+      },
+      {
+        "name": "YouTube Channel",
+        "url": "https://youtube.com/@AlTricksYT",
+        "iconUrl": "https://img.icons8.com/color/96/youtube-play.png",
+        "color": "#FF0033"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/AlTricksYT",
+        "iconUrl": "https://img.icons8.com/fluency/96/instagram-new.png",
+        "color": "#E1306C"
+      },
+      {
+        "name": "WhatsApp Channel",
+        "url": "https://whatsapp.com/channel/yourlink",
+        "iconUrl": "https://img.icons8.com/color/96/whatsapp--v1.png",
+        "color": "#25D366"
+      }
+    ]
   },
   "updatePopup": {
     "enabled": false,
     "latestVersionCode": 1,
+    "badge": "NEW UPDATE",
     "logoUrl": "https://raw.githubusercontent.com/nitin-kg/my-app-panel/refs/heads/main/IMG_20260727_133317(1).png",
     "title": "New Update Available!",
     "message": "Naya version aa gaya hai. App chalane ke liye update karein.",
